@@ -1,86 +1,77 @@
 # Flavian Ndunda
 
-Software Engineer | Laravel Developer | Open Source Contributor
+### Software Engineer | Solutions Architect
 
-I build scalable software that solves business challenges across fintech, logistics, eCommerce, enterprise systems, and tax compliance. My current focus is developing open-source tools that help developers build production-ready Laravel applications.
+**Designing systems. Engineering solutions. Building for scale.**
 
----
+I'm a Software Engineer from Kenya focused on designing, developing and architecting reliable software systems.
 
-## About
+My work revolves around solving complex business and institutional challenges through technology — from enterprise applications and financial integrations to distributed systems, automation and intelligent software.
 
-- Software Engineer from Kenya
-- Building enterprise applications with Laravel and PHP
-- Passionate about open source
-- Interested in Cloud, DevOps, Cybersecurity, and Software Architecture
+I believe good engineering goes beyond writing code. It requires understanding the problem, making deliberate architectural decisions and building systems that remain reliable as they evolve.
 
 ---
 
-## Current Projects
+### Engineering Focus
 
-- Runyt Express
-- Laravel eTIMS SDK
-- eTIMS POS
-- Enterprise ERP Systems
-- Business Automation Platforms
+- **Software Architecture** — System design, scalable applications, microservices and distributed systems.
+- **Enterprise Engineering** — ERP, EDRMS, CRM, workflow automation and business platforms.
+- **Backend Development** — API engineering, integrations, authentication and asynchronous processing.
+- **Frontend Development** — Modern web applications, responsive interfaces and progressive web applications.
+- **Infrastructure & DevOps** — Linux, Docker, Nginx, CI/CD and deployment automation.
+- **Cybersecurity** — Secure application design, infrastructure security and digital forensics.
+- **Artificial Intelligence** — AI-powered applications, intelligent automation and local LLM infrastructure.
+- **Financial Technology** — Payment integrations, fiscal systems and financial automation.
 
 ---
 
-## Tech Stack
+### Technology
 
-**Backend**
+**Languages & Backend**
 
-- Laravel
-- PHP
-- REST APIs
+`C#` `PHP` `JavaScript` `TypeScript` `Laravel` `.NET`
 
 **Frontend**
 
-- Livewire
-- Alpine.js
-- JavaScript
-- TypeScript (Learning)
+`Next.js` `React` `Vue.js` `Tailwind CSS`
 
-**Databases**
+**Databases & Messaging**
 
-- MySQL
-- PostgreSQL
+`PostgreSQL` `MySQL` `Redis`
 
-**Infrastructure**
+**Infrastructure & DevOps**
 
-- Docker
-- Linux
-- Nginx
-- GitHub Actions
+`Linux` `Docker` `Nginx` `GitHub Actions` `CI/CD`
+
+**Architecture**
+
+`REST APIs` `Microservices` `Event-Driven Architecture` `System Integration`
 
 ---
 
-## GitHub Statistics
+### Selected Work
 
+My engineering interests and projects include:
 
-## Activity
+- Open-source fiscal and financial integration tools.
+- Offline-first business and point-of-sale applications.
+- Enterprise document and records management.
+- Digital identity and visitor management systems.
+- Business process automation and enterprise platforms.
+- AI-assisted applications and intelligent automation.
 
-![Snake animation](https://raw.githubusercontent.com/flavian-ndunda/flavian-ndunda/output/github-contribution-grid-snake-dark.svg)
-![GitHub Streak](https://streak-stats.demolab.com?user=flavian-ndunda&theme=github-dark)
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=flavian-ndunda&theme=github-dark)
-
----
-
-## Featured Repositories
-
-- Laravel eTIMS SDK
-- eTIMS POS
-- Runyt Express
-- Business Automation Solutions
+Some of my enterprise engineering work is developed in private repositories and institutional environments. Those projects are represented here by their engineering domains rather than exposing proprietary implementations.
 
 ---
 
-## Contact
+### Engineering Philosophy
 
-Email: flavianndunda@gmail.com
+I am interested in the principles behind technology as much as the technology itself.
 
-GitHub: https://github.com/flavian-ndunda
+From the evolution of programming languages to distributed computing and modern software architecture, I enjoy understanding why systems are designed the way they are and how they can be made better.
+
+I value simplicity, security, maintainability and deliberate engineering.
 
 ---
 
-> Building technology that solves real business challenges across Africa while contributing to the global open-source community.
+**Building technology that stands the test of time.**
