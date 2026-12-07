@@ -6,7 +6,7 @@
 
 I'm a Software Engineer from Kenya focused on designing, developing and architecting reliable software systems.
 
-My work revolves around solving complex business and institutional challenges through technology — from enterprise applications and financial integrations to distributed systems, automation and intelligent software.
+My work revolves around solving complex business and institutional challenges through technology from enterprise applications and financial integrations to distributed systems, automation and intelligent software.
 
 I believe good engineering goes beyond writing code. It requires understanding the problem, making deliberate architectural decisions and building systems that remain reliable as they evolve.
 
